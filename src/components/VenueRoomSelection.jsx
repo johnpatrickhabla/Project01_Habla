@@ -2,8 +2,8 @@ import "./RoomSelection.css";
 import TotalCost from "./TotalCost";
 import { useState } from "react";
 import { useSelector, useDispatch } from "react-redux";
-import { incrementQuantity, decrementQuantity } from "./Venue";
-import { incrementAvQuantity, decrementAvQuantity } from "./av";
+import { incrementQuantity, decrementQuantity } from "./venueSelection";
+import { incrementAvQuantity, decrementAvQuantity } from "./avSlice";
 import { toggleMealSelection } from './mealsSlice';
 
 const Conference = () => {

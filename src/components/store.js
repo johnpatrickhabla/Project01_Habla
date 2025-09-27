@@ -1,6 +1,6 @@
 import { configureStore } from "@reduxjs/toolkit";
-import venueReducer from "./Venue";
-import avReducer from "./av";
+import venueReducer from "./venueSelection";
+import avReducer from "./avSlice";
 import mealsReducer from './mealsSlice';
 
 export default configureStore({

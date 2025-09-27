@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./App.css";
-import Conference from "./components/RoomSelection";
-import AboutUs from "./components/LandingPage";
+import Conference from "./components/VenueRoomSelection";
+import AboutUs from "./components/AboutPage";
 
 function App() {
   const [showVenue, setShowVenue] = useState(false);
