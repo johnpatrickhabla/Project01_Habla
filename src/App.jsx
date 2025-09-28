@@ -4,6 +4,7 @@ import Conference from "./components/VenueRoomSelection";
 import AboutUs from "./components/AboutPage";
 
 function App() {
+
   const [showVenue, setShowVenue] = useState(false);
 
   const handleGetStarted = () => {
@@ -28,15 +29,16 @@ function App() {
               </button>
             </div>
           </div>
+
           <div className="aboutus_main">
             <AboutUs />
           </div>
         </div>
       </header>
 
-      <div className={`event-list-container ${showVenue ? "visible" : ""}`}>
+      <section className={`event-list-container ${showVenue ? "visible" : ""}`}>
         <Conference />
-      </div>
+      </section>
     </>
   );
 }
